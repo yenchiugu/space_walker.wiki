@@ -1,4 +1,4 @@
-Welcome to the space_walker storyboard!
+Welcome to the Space Walker storyboard!
 
 這邊將會紀錄整個 space walker 計畫劇本的內容。
 
