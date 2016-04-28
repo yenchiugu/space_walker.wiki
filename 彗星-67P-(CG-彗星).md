@@ -4,6 +4,9 @@
  * 彗星探測船羅賽塔號(Rosetta)，深入研究有「橡膠小鴨」外號的CG彗星之後發現，這顆4公里寬的彗星質量高達100億噸，相當於15萬艘航空母艦。
 * 彗星的質感比較鬆散 （灰塵加碎片）
 
+# Rosetta 的旅程
+<img src="https://raw.githubusercontent.com/yenchiugu/space_walker/master/objects/67p%20/Rosetta%20Journey.jpg" width=500/>
+
 # 參考網址		
 * 羅賽塔新發現：「橡膠小鴨」彗星質量100億噸 http://world.yam.com/post.php?id=2420
 * 揭開太陽系謎團 沉睡的羅賽塔號再上路  http://world.yam.com/post.php?id=1546
