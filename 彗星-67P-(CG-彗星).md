@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/yenchiugu/space_walker/master/objects/67p%20/Comet_67P_on_22_August_2014_NavCam.jpg" width=250/>
+
 * 看起來像是黃色小鴨
 * 彗星的質感比較鬆散 （灰塵加碎片）
 
