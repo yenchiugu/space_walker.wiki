@@ -1,6 +1,7 @@
 <img src="https://raw.githubusercontent.com/yenchiugu/space_walker/master/objects/67p%20/Comet_67P_on_22_August_2014_NavCam.jpg" width=250/>
 
 * 看起來像是黃色小鴨
+ * 彗星探測船羅賽塔號(Rosetta)，深入研究有「橡膠小鴨」外號的CG彗星之後發現，這顆4公里寬的彗星質量高達100億噸，相當於15萬艘航空母艦。
 * 彗星的質感比較鬆散 （灰塵加碎片）
 
 # 參考網址		
