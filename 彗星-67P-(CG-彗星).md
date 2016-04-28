@@ -5,7 +5,7 @@
 * 彗星的質感比較鬆散 （灰塵加碎片）
 
 # Rosetta 的旅程
-<img src="https://raw.githubusercontent.com/yenchiugu/space_walker/master/objects/67p%20/Rosetta%20Journey.jpg" width=500/>
+<img src="https://raw.githubusercontent.com/yenchiugu/space_walker/master/objects/67p%20/Rosetta%20Journey.jpg" width=800/>
 
 # 參考網址		
 * 羅賽塔新發現：「橡膠小鴨」彗星質量100億噸 http://world.yam.com/post.php?id=2420
