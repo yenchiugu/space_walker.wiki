@@ -17,6 +17,14 @@
 ### 模擬影片
 https://www.youtube.com/watch?feature=player_detailpage&v=W8bVOGN9jSg
 
+### 3D Model 參考影片
+* CG 彗星 https://youtu.be/letzI5xwMR0
+* 羅賽塔號 https://youtu.be/lkhpDig0JGs
+* 羅賽塔號與CG彗星 https://youtu.be/lzJqCa8Lm4s
+* 菲萊號 https://youtu.be/yl6qGHCqpic
+
+
+
 # 參考網址		
 * 羅賽塔新發現：「橡膠小鴨」彗星質量100億噸 http://world.yam.com/post.php?id=2420
 * 揭開太陽系謎團 沉睡的羅賽塔號再上路  http://world.yam.com/post.php?id=1546
