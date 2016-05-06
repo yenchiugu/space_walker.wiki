@@ -4,6 +4,13 @@
  * 彗星探測船羅賽塔號(Rosetta)，深入研究有「橡膠小鴨」外號的CG彗星之後發現，這顆4公里寬的彗星質量高達100億噸，相當於15萬艘航空母艦。
 * 彗星的質感比較鬆散 （灰塵加碎片）
 
+# 3D Model 參考影片
+* CG 彗星 https://youtu.be/letzI5xwMR0
+* 羅賽塔號 https://youtu.be/lkhpDig0JGs
+* 羅賽塔號與CG彗星 https://youtu.be/lzJqCa8Lm4s
+* 菲萊號 https://youtu.be/yl6qGHCqpic
+
+
 # Rosetta 的旅程
 <img src="https://raw.githubusercontent.com/yenchiugu/space_walker/master/objects/67p%20/Rosetta%20Journey.jpg" width=800/>
 
@@ -16,13 +23,6 @@
 
 ### 模擬影片
 https://www.youtube.com/watch?feature=player_detailpage&v=W8bVOGN9jSg
-
-### 3D Model 參考影片
-* CG 彗星 https://youtu.be/letzI5xwMR0
-* 羅賽塔號 https://youtu.be/lkhpDig0JGs
-* 羅賽塔號與CG彗星 https://youtu.be/lzJqCa8Lm4s
-* 菲萊號 https://youtu.be/yl6qGHCqpic
-
 
 
 # 參考網址		
